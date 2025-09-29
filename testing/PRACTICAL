@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRACTICAL</title>
+</head>
+<body>
+   <div>
+    <nav class="navbar">
+        <h2>Menu</h2>
+        <ul>
+            <li>
+           <a href="">Welcome to my Portfolio</a>
+            </li>
+            <li>
+           <a href="">About Me</a>
+           </li>
+           <li>
+           <a href="">Projects</a>
+           </li>
+           <li>
+           <a href="">Contacts</a>
+           </li>
+        </ul>
+    </nav>
+        <h1>Welcome to my Portfolio</h1>
+   </div>
+   <div>
+    <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 084344.png" width="300"/>
+    <p>Hello! I am <em>SININGCHIVE</em>, this is my archives of my artworks and projects. I aspire to be a graphic designer and in this portfolio, I will be showcasing how far my skills have gone in graphic designing.</p>
+
+    <h2>About Me</h2>
+    <p>My name is Symon R. De Jesus. I am study MMA (Multimedia Arts) in FEU Tech. 1 year ago, I started to practice graphic designing. It was solely for acedemic purposes, but I wanted to do more outside of a school project. Hence, the creation of <em>SININGCHIVE.</em> My name is derived from two words: SINING + CHIVE. My initial name is supposed to be ARTCHIVES, but it was too common. So, I translated ART into tagalog which is SINING and combined it with the second syllable of the word archive "CHIVE". I make posters with a theme. Most of the time, my posters are linked with the topic of a specific song. I used to create in Canva. But, now I primarily use Adobe Photoshop. I also use Pinterest to get ideas and inspiriation. My projects doesn't stick with one type of media. Some are motion picutes and some are static posters. And the style I use in my posters are diverse.</p>
+
+    <h2>PROJECTS</h2>
+    <p>Here are some of my artworks!</p>
+    <ul>
+    <li>
+        <p>About You by The 1975</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081147.png" width="300"/>
+    </li>
+    <li>
+        <p>FML by SEVENTEEN</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081155.png" width="300"/>
+    </li>
+     <li>
+        <p>Multo by Cup Of Joe</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081203.png" width="300"/>
+    </li>
+    <li>
+        <p>Come Inside Of My Heart by IV Of Spades</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081208.png" width="300"/>
+    </li>
+    <li>
+        <p>Endgame by Taylor Swift (feat. Ed Sheeran & Future)</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081217.png" width="300"/>
+    </li>
+    <li>
+        <p>Dilaw by Maki</p>
+        <img src="c:\Users\srdejesus\Pictures\Screenshots\Screenshot 2025-09-29 081224.png" width="300"/>
+    </li>
+    </ul>
+
+    <h4>My Instagram</h4>
+    <p>If you want to see more of my artworks, check out my Instagram! You can search "siningchive", or you may click the link below.</p>
+    <a href="https://www.instagram.com/siningchive/">!CLICK HERE!</a>
+
+    <h2>Contacts</h2>
+    <p>Facebook: Symon De Jesus</p>
+    <p>Instagram: @symonrdj</p>
+    <p>Personal Email: symonsays95@gmail.com</p>
+    <p>School Email: srdejesus@fit.edu.ph</p>
+
+   </div> 
+</body>
+</html>
